@@ -1,0 +1,25 @@
+:root { --primary: #2c3e50; --accent: #e67e22; --success: #27ae60; --bg: #f0f3f5; }
+body { font-family: 'Hiragino Kaku Gothic ProN', sans-serif; line-height: 1.4; color: #333; max-width: 900px; margin: 0 auto; padding: 10px; background-color: var(--bg); }
+h1 { font-size: 1.2rem; text-align: center; color: var(--primary); margin-bottom: 10px; border-bottom: 2px solid var(--accent); }
+
+.item-card { background: white; border-radius: 8px; padding: 10px; margin-bottom: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+.item-name { font-weight: bold; font-size: 0.85rem; margin-bottom: 5px; display: block; }
+.button-group { display: flex; gap: 3px; }
+.score-btn { flex: 1; border: 1px solid #ddd; background: #fff; padding: 8px 0; border-radius: 4px; cursor: pointer; font-size: 0.9rem; }
+.score-btn.active.score-0 { background: #f2f2f2; color: #333; border-color: #ddd; }
+.score-btn.active.score-1 { background: #ffadad; color: #333; border-color: #ffadad; }
+.score-btn.active.score-2 { background: #ffd6a5; color: #333; border-color: #ffd6a5; }
+.score-btn.active.score-3 { background: #caffbf; color: #333; border-color: #caffbf; }
+.score-btn.active.score-4 { background: #a0c4ff; color: #333; border-color: #a0c4ff; }
+
+.sticky-footer { position: sticky; bottom: 5px; background: #2c3e50; color: white; padding: 12px; border-radius: 12px; box-shadow: 0 -4px 10px rgba(0,0,0,0.2); }
+.score-row { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #555; margin-bottom: 8px; }
+.score-val { font-size: 1.8rem; font-weight: bold; color: #f1c40f; }
+
+.rehab-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 8px; }
+.rehab-card { background: white; color: #333; border-radius: 6px; padding: 10px; font-size: 0.8rem; border-left: 5px solid var(--accent); }
+.rehab-title { font-weight: bold; color: #d35400; font-size: 0.9rem; margin-bottom: 4px; border-bottom: 1px solid #eee; }
+
+.dosage { background: #fff4e6; padding: 5px; border-radius: 4px; margin: 5px 0; color: #d35400; font-weight: bold; }
+.stats { background: #f8f9fa; padding: 4px; border-radius: 4px; text-align: center; font-family: monospace; font-size: 0.75rem; margin-top: 5px; }
+.pmid { font-size: 0.7rem; color: #3498db; text-align: right; display: block; margin-top: 3px; }
